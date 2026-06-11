@@ -1,0 +1,3 @@
+model_name,drive,velocity,alignment,repulsion,contact_repulsion,helbing_repulsion,phi,rho_drive,rho_velocity,rho_alignment,rho_repulsion,rho_contact_repulsion,rho_helbing_repulsion,rho_phi
+learned,0.08997124172190987,0.0,0.0,0.06336238018823366,0.0,-0.03119843245475616,0.0,0.0,0.07815233530839633,-0.004647232752804621,0.0,0.0,0.0,0.0
+sfm,0.074379464677051,,,0.030397077213064557,0.010124349718312943,0.020272727494750703,,,,,,,,
